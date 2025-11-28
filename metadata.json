@@ -1,0 +1,5 @@
+{
+  "name": "Treino Pro",
+  "description": "Aplicação para registro e acompanhamento de treinos de musculação, com divisão por grupos musculares e análise de evolução.",
+  "requestFramePermissions": []
+}
